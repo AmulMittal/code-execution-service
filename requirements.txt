@@ -1,0 +1,11 @@
+temporalio
+fastapi
+uvicorn
+docker
+groq
+sse-starlette
+python-dotenv
+langgraph
+langchain
+langchain-groq
+httpx
